@@ -1,0 +1,37 @@
+2026-02-13T08:32:22.902Z info: Code: 200 | Message: Tout les jeux ont été récupérés
+2026-02-13T08:34:50.320Z info: Code: 200 | Message: Tout les jeux ont été récupérés
+2026-02-13T08:34:51.360Z info: Code: 200 | Message: Tout les jeux ont été récupérés
+2026-02-13T08:43:43.314Z info: Code: 200 | Message: Tout les jeux ont été récupérés
+2026-02-13T09:08:31.552Z info: Code: 200 | Message: La liste des articles a été récupérée avec succès
+2026-02-13T09:11:08.085Z info: Code: 200 | Message: La liste des articles a été récupérée avec succès
+2026-02-13T09:12:14.089Z info: Code: 200 | Message: L'article a été créé avec succès
+2026-02-13T09:29:54.042Z info: Code: 200 | Message: La liste des articles a été récupérée avec succès
+2026-02-13T09:29:56.348Z info: Code: 404 | Message: Article introuvable
+2026-02-13T09:29:59.312Z info: Code: 200 | Message: La liste des articles a été récupérée avec succès
+2026-02-13T09:31:23.031Z info: Code: 200 | Message: La liste des articles a été récupérée avec succès
+2026-02-13T09:31:31.117Z info: Code: 200 | Message: La liste des articles a été récupérée avec succès
+2026-02-13T09:33:50.564Z info: Code: 404 | Message: Article introuvable
+2026-02-13T09:34:17.296Z info: Code: 404 | Message: Article introuvable
+2026-02-13T09:34:22.221Z info: Code: 404 | Message: Article introuvable
+2026-02-13T09:44:38.949Z info: Code: 404 | Message: Article introuvable
+2026-02-13T09:44:56.303Z info: Code: 404 | Message: Article introuvable
+2026-02-13T09:45:18.532Z info: Code: 200 | Message: L'article a été récupéré avec succès
+2026-02-13T09:47:26.192Z info: Code: 200 | Message: L'article a été récupéré avec succès
+2026-02-13T09:47:26.423Z info: Code: 200 | Message: L'article a été récupéré avec succès
+2026-02-13T09:47:27.139Z info: Code: 200 | Message: L'article a été récupéré avec succès
+2026-02-13T09:47:27.305Z info: Code: 200 | Message: L'article a été récupéré avec succès
+2026-02-13T09:47:48.506Z info: Code: 200 | Message: L'article a été mis à jour avec succès
+2026-02-13T09:48:22.610Z info: Code: 200 | Message: L'article a été supprimé avec succès
+2026-02-13T09:48:37.151Z info: Code: 200 | Message: L'article a été créé avec succès
+2026-02-13T09:51:34.966Z info: Code: 404 | Message: Article introuvable
+2026-02-13T09:51:37.254Z info: Code: 404 | Message: Article introuvable
+2026-02-13T09:51:40.242Z info: Code: 200 | Message: La liste des articles a été récupérée avec succès
+2026-02-13T09:51:46.143Z info: Code: 200 | Message: L'article a été récupéré avec succès
+2026-02-13T10:15:53.223Z info: Récupération de tous les articles - Quantité : 2
+2026-02-13T10:15:53.224Z info: Code: 200 | Message: La liste des articles a été récupérée avec succès
+2026-02-13T10:15:53.227Z info: Nouvel article créé - UID: 1234-test-uuid | Titre: Article de Test Jest
+2026-02-13T10:15:53.228Z info: Code: 200 | Message: L'article a été créé avec succès
+2026-02-13T10:15:53.229Z warn: Échec de récupération : Article introuvable - UID: uid-inexistant
+2026-02-13T10:15:53.229Z info: Code: 404 | Message: Article introuvable
+2026-02-13T10:25:20.028Z info: Nouvel article créé - UID: db8bf6e9-1463-47cb-94a7-65bdb460fd25 | Titre: Titre par défaut
+2026-02-13T10:25:20.029Z info: Code: 200 | Message: L'article a été créé avec succès
